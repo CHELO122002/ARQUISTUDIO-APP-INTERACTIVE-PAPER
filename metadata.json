@@ -1,0 +1,6 @@
+{
+  "name": "Taller de Diseño IX — Montes de Oca | Paper Interactivo UCR-EAQ",
+  "description": "Paper interactivo en canvas infinito para el proyecto académico UCR — EAQ — ARQUISTUDIO — Taller de Diseño IX (Montes de Oca).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
